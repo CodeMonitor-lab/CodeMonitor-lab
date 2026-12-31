@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm RAM</h1>
+<h1 align="center">Hi 👋, I'm Nitesh</h1>
 <h3 align="center">A passionate Full Stack Web Developer from India</h3>
 <p align='center' >
 I'm a Developer who specializes in building dynamic and responsive web applications that deliver seamless user experiences and scalable solutions. I'm passionate about creating user-focused digital products with clean architecture, performance optimization, and modern UI/UX design.
